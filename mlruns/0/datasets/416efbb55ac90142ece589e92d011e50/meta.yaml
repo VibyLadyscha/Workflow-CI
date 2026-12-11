@@ -1,0 +1,15 @@
+digest: e1f70c9b
+name: dataset
+profile: '{"num_rows": 76902, "num_elements": 845922}'
+schema: '{"mlflow_colspec": [{"type": "long", "name": "gender", "required": true},
+  {"type": "double", "name": "age", "required": true}, {"type": "long", "name": "hypertension",
+  "required": true}, {"type": "long", "name": "heart_disease", "required": true},
+  {"type": "double", "name": "bmi", "required": true}, {"type": "double", "name":
+  "HbA1c_level", "required": true}, {"type": "double", "name": "blood_glucose_level",
+  "required": true}, {"type": "long", "name": "smoking_current", "required": true},
+  {"type": "long", "name": "smoking_never", "required": true}, {"type": "long", "name":
+  "smoking_no_info", "required": true}, {"type": "long", "name": "smoking_past", "required":
+  true}]}'
+source: '{"tags": {"mlflow.user": "runner", "mlflow.source.name": "modelling.py",
+  "mlflow.source.type": "LOCAL", "mlflow.source.git.commit": "a73409e4234ab786e8f3901ba84a4e14f8566439"}}'
+source_type: code

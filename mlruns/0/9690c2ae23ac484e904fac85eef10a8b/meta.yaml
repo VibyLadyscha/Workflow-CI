@@ -1,0 +1,15 @@
+artifact_uri: file:///home/runner/work/Workflow-CI/Workflow-CI/mlruns/0/9690c2ae23ac484e904fac85eef10a8b/artifacts
+end_time: 1797005194162
+entry_point_name: ''
+experiment_id: '0'
+lifecycle_stage: active
+run_id: 9690c2ae23ac484e904fac85eef10a8b
+run_name: luminous-wren-728
+run_uuid: 9690c2ae23ac484e904fac85eef10a8b
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1797005182945
+status: 3
+tags: []
+user_id: runner
